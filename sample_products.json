@@ -1,0 +1,12 @@
+[
+  {"sku_id":"AGT-001","brand":"Al Foah","name":"Madina Dates 400g","category":"Dates","rrp_aed":45.0},
+  {"sku_id":"AGT-002","brand":"BMB","name":"Mixed Nuts Salted 150g","category":"Snacks","rrp_aed":18.5},
+  {"sku_id":"AGT-003","brand":"Abu Auf","name":"Dark Chocolate Bar 100g","category":"Snacks","rrp_aed":12.0},
+  {"sku_id":"AGT-004","brand":"Al Ain","name":"Drinking Water 1.5L","category":"Water","rrp_aed":2.5},
+  {"sku_id":"AGT-005","brand":"VOSS","name":"Artesian Still Water 500ml","category":"Water","rrp_aed":18.0},
+  {"sku_id":"AGT-006","brand":"Campa Cola","name":"Soft Drink Can 330ml","category":"Beverages","rrp_aed":3.5},
+  {"sku_id":"AGT-007","brand":"SunRice","name":"Microwave Basmati Rice 250g","category":"Pantry","rrp_aed":9.9},
+  {"sku_id":"AGT-008","brand":"Grand Mills","name":"All Purpose Flour 1kg","category":"Pantry","rrp_aed":8.5},
+  {"sku_id":"AGT-009","brand":"Alpin","name":"Natural Mineral Water 500ml","category":"Water","rrp_aed":3.0},
+  {"sku_id":"AGT-010","brand":"Al Bayan","name":"Drinking Water 500ml","category":"Water","rrp_aed":1.5}
+]
